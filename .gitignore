@@ -17,6 +17,9 @@ next-env.d.ts
 /.lighthouseci/
 /coverage/
 
+# the Netlify site: its own git repo, kept in this folder
+/Netlify/
+
 # local scratch
 .DS_Store
 /.vercel

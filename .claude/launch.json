@@ -36,6 +36,12 @@
       "runtimeExecutable": "/Users/guyratzon/.local/nodejs/bin/node",
       "runtimeArgs": ["/Users/guyratzon/ClaudeCode/precicv-demo/node_modules/next/dist/bin/next", "start", "/Users/guyratzon/ClaudeCode/precicv-demo", "--port", "4104"],
       "port": 4104
+    },
+    {
+      "name": "netlify-dev",
+      "runtimeExecutable": "/Users/guyratzon/.local/nodejs/bin/node",
+      "runtimeArgs": ["Netlify/node_modules/vite/bin/vite.js", "Netlify", "--port", "5173", "--strictPort"],
+      "port": 5173
     }
   ]
 }
