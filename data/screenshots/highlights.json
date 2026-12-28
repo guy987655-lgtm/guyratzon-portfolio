@@ -1,0 +1,93 @@
+{
+  "slug": "highlights",
+  "mode": "manual",
+  "capturedAt": "2026-12-28T12:51:00.000Z",
+  "source": "http://127.0.0.1",
+  "manifestVersion": "manual",
+  "shots": [
+    {
+      "route": "editor",
+      "locale": "he",
+      "device": "desktop",
+      "theme": "any",
+      "width": 2880,
+      "height": 1800,
+      "file": "/exhibit/highlights/manual/editor-he-desktop-any.a1e3958cf3.webp",
+      "hash": "a1e3958cf3",
+      "capturedAt": "2026-12-28T12:51:00.000Z",
+      "status": "new"
+    },
+    {
+      "route": "play-list",
+      "locale": "he",
+      "device": "desktop",
+      "theme": "any",
+      "width": 2880,
+      "height": 1800,
+      "file": "/exhibit/highlights/manual/play-list-he-desktop-any.387f2748af.webp",
+      "hash": "387f2748af",
+      "capturedAt": "2026-12-28T12:51:00.000Z",
+      "status": "new"
+    },
+    {
+      "route": "design-lab",
+      "locale": "he",
+      "device": "desktop",
+      "theme": "any",
+      "width": 2880,
+      "height": 1800,
+      "file": "/exhibit/highlights/manual/design-lab-he-desktop-any.574dfc7ef5.webp",
+      "hash": "574dfc7ef5",
+      "capturedAt": "2026-12-28T12:51:00.000Z",
+      "status": "new"
+    },
+    {
+      "route": "recap-opening",
+      "locale": "he",
+      "device": "desktop",
+      "theme": "any",
+      "width": 1920,
+      "height": 1080,
+      "file": "/exhibit/highlights/manual/recap-opening-he-desktop-any.8338c97a79.webp",
+      "hash": "8338c97a79",
+      "capturedAt": "2026-12-28T12:51:00.000Z",
+      "status": "new"
+    },
+    {
+      "route": "recap-scorebug",
+      "locale": "he",
+      "device": "desktop",
+      "theme": "any",
+      "width": 1920,
+      "height": 1080,
+      "file": "/exhibit/highlights/manual/recap-scorebug-he-desktop-any.c81ca177ce.webp",
+      "hash": "c81ca177ce",
+      "capturedAt": "2026-12-28T12:51:00.000Z",
+      "status": "new"
+    },
+    {
+      "route": "recap-card",
+      "locale": "he",
+      "device": "desktop",
+      "theme": "any",
+      "width": 1920,
+      "height": 1080,
+      "file": "/exhibit/highlights/manual/recap-card-he-desktop-any.bca3e90f8a.webp",
+      "hash": "bca3e90f8a",
+      "capturedAt": "2026-12-28T12:51:00.000Z",
+      "status": "new"
+    },
+    {
+      "route": "recap-lineup",
+      "locale": "he",
+      "device": "desktop",
+      "theme": "any",
+      "width": 1920,
+      "height": 1080,
+      "file": "/exhibit/highlights/manual/recap-lineup-he-desktop-any.1685991827.webp",
+      "hash": "1685991827",
+      "capturedAt": "2026-12-28T12:51:00.000Z",
+      "status": "new"
+    }
+  ]
+}

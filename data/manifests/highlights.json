@@ -1,0 +1,25 @@
+{
+  "slug": "highlights",
+  "title": { "he": "עורך סרטוני כדורגל", "en": "Football Highlights Editor" },
+  "headline": {
+    "he": "מערכת מקומית שהופכת צילום של משחק לסרטון אישי לכל שחקן ולתקציר ערוך",
+    "en": "A local system that turns match footage into a personal reel for every player and an edited recap"
+  },
+  "status": "live",
+  "depth": "full",
+  "version": "manual",
+  "updatedAt": "2026-12-28T00:00:00+02:00",
+  "stack": ["Python", "ffmpeg", "JavaScript", "TypeScript", "React", "Remotion", "Vite", "Claude Code", "Gemini"],
+  "facts": [
+    { "label": { "he": "נבנה", "en": "Built" }, "value": { "he": "דצמבר 2026", "en": "December 2026" } },
+    { "label": { "he": "משחקים", "en": "Matches" }, "value": { "he": "8", "en": "8" } },
+    { "label": { "he": "מהלכים", "en": "Plays" }, "value": { "he": "330", "en": "330" } },
+    { "label": { "he": "סרטונים", "en": "Videos" }, "value": { "he": "150", "en": "150" } }
+  ],
+  "highlights": [],
+  "demoMode": {
+    "supported": false,
+    "note": { "he": "צילומים מהמערכת עצמה. היא רצה מקומית ואין לה קישור ציבורי", "en": "Screens from the system itself. It runs locally and has no public link" }
+  },
+  "locales": ["he"]
+}
