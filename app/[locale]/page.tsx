@@ -39,6 +39,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         points: project.peek.map((p) => tr(p, locale)),
         href: projectHref(project.slug, locale),
         liveUrl: source.liveDemoUrl,
+        dataLabel: project.realScreens ? m.card.realScreens : m.card.demoData,
         screens: project.gallery.slice(0, 4).flatMap((item) => {
           const shot = galleryShot(screenshots, item, locale, "desktop");
           return shot ? [{ light: shot.light, dark: shot.dark, caption: tr(item.caption, locale) }] : [];
@@ -75,15 +76,16 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           </h2>
           <p className="text-muted">{m.home.menuLead}</p>
         </div>
-        <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        {/* One featured card, then a row of two and a row of three. */}
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
           {featured && (
-            <li className="sm:col-span-2 xl:col-span-4">
+            <li className="sm:col-span-2 lg:col-span-6">
               <ProjectCard exhibit={featured} locale={locale} featured />
             </li>
           )}
-          {rest.map((exhibit) => (
-            <li key={exhibit.project.slug}>
-              <ProjectCard exhibit={exhibit} locale={locale} />
+          {rest.map((exhibit, i) => (
+            <li key={exhibit.project.slug} className={i < 2 ? "lg:col-span-3" : "lg:col-span-2"}>
+              <ProjectCard exhibit={exhibit} locale={locale} wide={i < 2} />
             </li>
           ))}
         </ul>
@@ -129,7 +131,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           screen: m.peek.screen,
           previous: m.a11y.previous,
           next: m.a11y.next,
-          demoData: m.card.demoData,
         }}
       />
     </>

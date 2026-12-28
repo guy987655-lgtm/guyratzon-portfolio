@@ -1,5 +1,6 @@
 import { localizePath, tr, type Locale } from "@/lib/i18n";
 import type { Project, Slug } from "../types";
+import { highlights } from "./highlights";
 import { ibi } from "./ibi";
 import { piggybank } from "./piggybank";
 import { specv } from "./specv";
@@ -7,7 +8,7 @@ import { tape } from "./tape";
 import { worldcup } from "./worldcup";
 
 /** Menu order. SpeCV first — the chef's recommendation. */
-export const projects: Project[] = [specv, ibi, tape, piggybank, worldcup];
+export const projects: Project[] = [specv, highlights, ibi, tape, piggybank, worldcup];
 
 export const projectMeta = projects.map(({ slug, title, tagline }) => ({ slug, title, tagline }));
 

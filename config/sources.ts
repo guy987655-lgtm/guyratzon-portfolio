@@ -39,6 +39,20 @@ export const sources: Source[] = [
     ],
   },
   {
+    slug: "highlights",
+    siteUrl: "http://127.0.0.1", // runs only on Guy's computer; the screens are added by hand and no script captures them
+    capture: "manual",
+    allowedPaths: [
+      { id: "editor", path: "/#editor" },
+      { id: "play-list", path: "/#play-list" },
+      { id: "design-lab", path: "/#design-lab" },
+      { id: "recap-opening", path: "/#recap-opening" },
+      { id: "recap-scorebug", path: "/#recap-scorebug" },
+      { id: "recap-card", path: "/#recap-card" },
+      { id: "recap-lineup", path: "/#recap-lineup" },
+    ],
+  },
+  {
     slug: "ibi",
     siteUrl: "http://127.0.0.1:4199", // local capture harness only — never a live site
     capture: "manual",

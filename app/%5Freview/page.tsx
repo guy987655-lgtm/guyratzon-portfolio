@@ -16,6 +16,7 @@ const STATUS_STYLE: Record<Shot["status"], string> = {
 const CHECKLIST = [
   "Only the demo persona (Dana Cohen) and invented values appear — no real name, amount, holding, weight or friend.",
   "The demo banner is visible in every shot.",
+  "Exception: Football Highlights Editor shows real screens, added by hand and approved by Guy one by one.",
   "Nothing looks like a logged-in account, an email inbox, or a real document.",
   "Callout numbers still point at the right element.",
 ];

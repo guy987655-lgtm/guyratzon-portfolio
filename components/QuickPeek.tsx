@@ -12,10 +12,12 @@ export type PeekItem = {
   points: string[];
   href: string;
   liveUrl?: string;
+  /** What the screens show: "Demo data", or "Real screens" for the one real exhibit. */
+  dataLabel: string;
   screens: { light: Shot | null; dark: Shot | null; caption: string }[];
 };
 
-type Labels = { close: string; readStory: string; openLive: string; points: string; screen: string; previous: string; next: string; demoData: string };
+type Labels = { close: string; readStory: string; openLive: string; points: string; screen: string; previous: string; next: string };
 
 /**
  * The quick look: one native modal <dialog> for all cards (Esc, focus trap and top layer for free;
@@ -154,7 +156,7 @@ export function QuickPeek({ items, labels, rtl }: { items: Record<string, PeekIt
                           className={`absolute inset-0 h-full w-full object-cover object-top ${arr.length > 1 ? (j === 0 ? "dark:hidden" : "hidden dark:block") : ""}`}
                         />
                       ))}
-                    <span className="absolute start-3 top-3 rounded-full bg-ink/80 px-2.5 py-1 text-xs font-medium text-paper">{labels.demoData}</span>
+                    <span className="absolute start-3 top-3 rounded-full bg-ink/80 px-2.5 py-1 text-xs font-medium text-paper">{item.dataLabel}</span>
                   </div>
                   <figcaption className="px-4 py-2.5 text-sm text-muted">{s.caption}</figcaption>
                 </figure>

@@ -5,7 +5,7 @@ export const en: Messages = {
   meta: {
     siteName: "Guy Ratzon - Portfolio",
     description:
-      "Guy Ratzon's portfolio: five products I built, how I built them, and the calls I made along the way. Every screen shows demo data.",
+      "Guy Ratzon's portfolio: six products I built, how I built them, and the calls I made along the way. Shown with demo data, except one project that shows real screens.",
   },
   a11y: {
     skipToContent: "Skip to content",
@@ -28,12 +28,12 @@ export const en: Messages = {
   home: {
     name: "Guy Ratzon",
     role: "Senior data analyst with AI at the core of how I work",
-    lead: "Five products I built myself, from idea to production, and the story of each: the problem, the calls I made, and what broke on the way.",
+    lead: "Six products I built myself, from idea to production, and the story of each: the problem, the calls I made, and what broke on the way.",
     leadSecond: "My résumé says what I did. This shows how I think.",
     cta: "See the work",
     ctaSecondary: "How I work",
     menuTitle: "The menu",
-    menuLead: "Five pieces of work, and a suggestion where to start.",
+    menuLead: "Six pieces of work, and a suggestion where to start.",
     howTitle: "How I work",
     howPoints: [
       "Start from the need, not from what exists: when no tool fits, I build one.",
@@ -41,7 +41,7 @@ export const en: Messages = {
       "Build with Claude Code, and step in wherever judgment matters: the data model, privacy, what to measure.",
     ],
     howLink: "The full page",
-    freshness: "Every screen was captured automatically from the live sites, in demo mode. Last update: {date}.",
+    freshness: "Screens were captured automatically from the live sites, in demo mode, except Football Highlights Editor, captured from the system itself. Last update: {date}.",
   },
   card: {
     quickLook: "Quick look",
@@ -49,6 +49,8 @@ export const en: Messages = {
     updated: "Updated {when}",
     fromDemo: "From the demo version",
     demoData: "Demo data",
+    fromReal: "Screens from the system itself",
+    realScreens: "Real screens",
     stack: "Stack",
   },
   peek: {
@@ -71,6 +73,7 @@ export const en: Messages = {
     tradeoff: "What I gave up",
     openLive: "Open the live site",
     noLive: "No live link - shown only through screenshots of a demo version",
+    noLiveReal: "No public link - it runs locally, on my computer",
     interface: "Interface in {lang}",
     langHe: "Hebrew",
     langEn: "English",
@@ -105,7 +108,7 @@ export const en: Messages = {
   footer: {
     linkedin: "LinkedIn",
     email: "Email",
-    note: "Built and maintained by Guy Ratzon. Every screen on this site shows demo data only.",
+    note: "Built and maintained by Guy Ratzon. Screens on this site show demo data, except Football Highlights Editor, which shows real screens.",
   },
   notFound: {
     title: "Page not found",

@@ -6,7 +6,7 @@ type Item = { href: string; label: string };
 
 /**
  * Hamburger → full-screen layer (native modal <dialog>: Esc, focus trap and focus return for free).
- * Holds the main nav, the five projects by name, and both toggles, so any destination is ≤ 2 taps away.
+ * Holds the main nav, the projects by name, and both toggles, so any destination is ≤ 2 taps away.
  */
 export function MobileMenu({
   nav,

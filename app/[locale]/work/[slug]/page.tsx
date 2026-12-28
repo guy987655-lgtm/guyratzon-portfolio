@@ -61,7 +61,8 @@ export default async function ProjectPage({ params }: PageProps<"/[locale]/work/
   const next = nextProject(project.slug);
   const foreignUi = interfaceDiffers(project.interfaceLocales, locale);
   const uiLang = (l: Locale) => (l === "he" ? m.project.langHe : m.project.langEn);
-  const badges = [m.card.demoData, ...(foreignUi ? [fill(m.project.interface, { lang: uiLang(project.interfaceLocales[0] ?? "en") })] : [])];
+  const dataLabel = project.realScreens ? m.card.realScreens : m.card.demoData;
+  const badges = [dataLabel, ...(foreignUi ? [fill(m.project.interface, { lang: uiLang(project.interfaceLocales[0] ?? "en") })] : [])];
 
   const slides: GallerySlide[] = project.gallery.map((item) => {
     const route = routeFor(item.route, locale);
@@ -113,7 +114,7 @@ export default async function ProjectPage({ params }: PageProps<"/[locale]/work/
             </span>
             <span className="text-muted">{fill(m.project.builtAt, { date: formatDate(project.builtAt, locale, { month: "long", year: "numeric" }) })}</span>
             <span className="text-muted">
-              {source.capture === "manual" || !updatedAt ? m.card.fromDemo : <RelativeTime iso={updatedAt} locale={locale} template={m.card.updated} />}
+              {source.capture === "manual" || !updatedAt ? (project.realScreens ? m.card.fromReal : m.card.fromDemo) : <RelativeTime iso={updatedAt} locale={locale} template={m.card.updated} />}
             </span>
           </div>
           <p className="mt-4 max-w-prose">{tr(project.usage, locale)}</p>
@@ -136,7 +137,7 @@ export default async function ProjectPage({ params }: PageProps<"/[locale]/work/
                 {m.project.openLive} <span aria-hidden="true">↗</span>
               </a>
             ) : (
-              <p className="rounded-full border border-dashed border-line px-4 py-2 text-sm text-muted">{m.project.noLive}</p>
+              <p className="rounded-full border border-dashed border-line px-4 py-2 text-sm text-muted">{project.realScreens ? m.project.noLiveReal : m.project.noLive}</p>
             )}
             {project.slug === "specv" && (
               <Link href={localizePath("/work/specv/data", locale)} className="rounded-full border border-line bg-surface px-6 py-3 font-semibold hover:bg-sunken">
@@ -174,7 +175,7 @@ export default async function ProjectPage({ params }: PageProps<"/[locale]/work/
               previous: m.a11y.previous,
               next: m.a11y.next,
               screen: m.peek.screen,
-              demoData: m.card.demoData,
+              demoData: dataLabel,
               calloutsTitle: m.project.calloutsTitle,
             }}
           />
@@ -218,7 +219,7 @@ export default async function ProjectPage({ params }: PageProps<"/[locale]/work/
               {m.project.whatBroke}
             </h2>
             <div className="rounded-2xl border border-chef/25 bg-chef-soft p-6 sm:p-8">
-              <p className="max-w-prose text-lg">{tr(project.whatBroke, locale)}</p>
+              <p className="max-w-prose whitespace-pre-line text-lg">{tr(project.whatBroke, locale)}</p>
             </div>
           </section>
         )}

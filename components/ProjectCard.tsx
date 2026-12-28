@@ -9,14 +9,14 @@ import { ShotImage } from "./ShotImage";
  * A menu card. The whole card is a link to the full story (stretched title link, so it works
  * without JS); "Quick look" is also a real link that JS upgrades into the peek dialog.
  */
-export function ProjectCard({ exhibit, locale, featured = false }: { exhibit: Exhibit; locale: Locale; featured?: boolean }) {
+export function ProjectCard({ exhibit, locale, featured = false, wide = false }: { exhibit: Exhibit; locale: Locale; featured?: boolean; wide?: boolean }) {
   const { project, screenshots } = exhibit;
   const m = getMessages(locale);
   const href = projectHref(project.slug, locale);
   const title = tr(project.title, locale);
   const first = project.gallery[0] ? galleryShot(screenshots, project.gallery[0], locale, "desktop") : null;
   const second = project.gallery[1] ? galleryShot(screenshots, project.gallery[1], locale, "desktop") : null;
-  const imageSizes = featured ? "(min-width: 1024px) 680px, 100vw" : "(min-width: 1280px) 290px, (min-width: 640px) 50vw, 100vw";
+  const imageSizes = featured ? "(min-width: 1024px) 680px, 100vw" : `(min-width: 1024px) ${wide ? 560 : 370}px, (min-width: 640px) 50vw, 100vw`;
 
   return (
     <article
@@ -52,7 +52,7 @@ export function ProjectCard({ exhibit, locale, featured = false }: { exhibit: Ex
           </div>
         )}
         <span className="absolute start-3 top-3 rounded-full bg-ink/80 px-2.5 py-1 text-xs font-medium text-paper backdrop-blur">
-          {m.card.demoData}
+          {project.realScreens ? m.card.realScreens : m.card.demoData}
         </span>
       </div>
 

@@ -23,6 +23,26 @@ export const diagrams: Record<string, L10n> = {
   D --> E
   E --> W[("Star-schema warehouse")]`,
   },
+  "highlights-pipeline": {
+    he: `flowchart RL
+  V["קליפים מהמצלמה"] --> N["איחוד כפילויות וחיתוך, Python"]
+  N --> E["עורך: מה קרה, מי, ולאן"]
+  E --> M[("קובץ נתונים לכל משחק")]
+  M --> L["מעבדת עיצוב: תצוגה חיה"]
+  L -->|"האישור שלי"| R["רינדור של מה שהשתנה"]
+  M --> R
+  R --> C["בדיקת כל קובץ"]
+  C --> D["תיקייה משותפת"]`,
+    en: `flowchart LR
+  V["Camera clips"] --> N["Merge duplicates and trim, Python"]
+  N --> E["Editor: what, who, where"]
+  E --> M[("One data file per match")]
+  M --> L["Design lab: live preview"]
+  L -->|"my approval"| R["Render only what changed"]
+  M --> R
+  R --> C["Check every file"]
+  C --> D["Shared folder"]`,
+  },
   "ibi-pipeline": {
     he: `flowchart RL
   R["דוחות תנועות מהברוקר"] --> P["נירמול בפייתון, מקומית"]

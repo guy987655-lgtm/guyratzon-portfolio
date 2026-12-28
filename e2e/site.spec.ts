@@ -84,7 +84,7 @@ test.describe("indexing", () => {
 });
 
 for (const theme of ["light", "dark"] as const) {
-  for (const path of ["/he", "/en", "/he/work/specv", "/en/work/specv/data", "/he/about"]) {
+  for (const path of ["/he", "/en", "/he/work/specv", "/en/work/specv/data", "/he/work/highlights", "/he/about"]) {
     test(`a11y ${path} (${theme})`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: theme });
       await page.goto(path);

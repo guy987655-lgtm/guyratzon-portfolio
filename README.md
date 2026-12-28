@@ -1,6 +1,6 @@
 # Guy Ratzon — portfolio
 
-Bilingual (Hebrew RTL default, English) portfolio at **guyratzon.vercel.app**. Five projects, each shown only
+Bilingual (Hebrew RTL default, English) portfolio at **guyratzon.vercel.app**. Six projects, five of them shown only
 through a demo mode on invented data; screenshots refresh themselves and go live only after a review.
 
 ```bash
@@ -19,7 +19,7 @@ PW_CHANNEL=chrome npx playwright test   # e2e, accessibility, LCP under slow 4G
 | `content/projects/*.ts` | The story of each project, `{ he, en }` for every sentence |
 | `content/pages/*.ts`, `content/data-room/*` | How I work, About, SpeCV's data model room |
 | `messages/he.ts` / `en.ts` | UI strings — English is typed against Hebrew, so a missing key fails `tsc` |
-| `config/sources.ts` | The five source sites and the **allowlist** of routes that may be captured |
+| `config/sources.ts` | The six sources and the **allowlist** of routes that may be captured |
 | `lib/exhibit/schema.ts` | The `/api/exhibit` manifest contract every source site serves |
 | `data/manifests`, `data/screenshots`, `public/exhibit` | Reviewed manifest snapshots, capture index, images (written by the pipeline) |
 | `content/diagrams.ts` → `public/diagrams` | Mermaid sources, pre-rendered by `npm run render-assets` |
@@ -31,6 +31,8 @@ PW_CHANNEL=chrome npx playwright test   # e2e, accessibility, LCP under slow 4G
 - Anything only Guy can confirm is marked `TODO(guy)`. Allowed while the site is noindexed for review;
   **fails the build once `INDEXING=true`** (launch).
 - No real data, anywhere: no amounts, holdings, weights, names of real people. Screens come only from demo modes.
+  **One exception, approved by Guy:** `highlights` shows real screens from the system itself (`realScreens: true`), and is labeled
+  "Real screens" instead of "Demo data". Its text still names no people, club or opponents.
 
 ## Screenshots: capture → review → publish
 
@@ -46,6 +48,9 @@ Local capture against the demo servers: `npx tsx scripts/screenshots/capture.ts 
 
 IBI is **manual**: `npx tsx scripts/screenshots/ibi-harness.ts --channel chrome` feeds the dashboard's embed mode an
 invented portfolio (`scripts/screenshots/ibi-fixture.ts`) and refuses to run if any invented security matches a real one.
+
+**Football Highlights Editor is manual too**, and no script captures it. To remove a screen: delete its entry from `gallery` in
+`content/projects/highlights.ts` and from `data/screenshots/highlights.json`, and its file from `public/exhibit/highlights/manual/`.
 
 ## Data model room
 

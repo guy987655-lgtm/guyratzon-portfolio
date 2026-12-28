@@ -1,6 +1,6 @@
 import type { L10n, Locale } from "@/lib/i18n";
 
-export const SLUGS = ["specv", "ibi", "tape", "piggybank", "worldcup"] as const;
+export const SLUGS = ["specv", "highlights", "ibi", "tape", "piggybank", "worldcup"] as const;
 export type Slug = (typeof SLUGS)[number];
 
 export type Device = "mobile" | "desktop";
@@ -31,7 +31,9 @@ export type Project = {
   title: L10n;
   tagline: L10n;
   depth: "full" | "compact";
-  /** Public demo-mode entry. Absent for IBI (manual screenshots, no live link). */
+  /** Shown through real screens instead of demo data (Football Highlights Editor only). Changes the badges and notes. */
+  realScreens?: boolean;
+  /** Public demo-mode entry. Absent for manual exhibits (no live link). */
   liveUrl?: string;
   stack: string[];
   /** ISO date of the first commit (verifiable). */
